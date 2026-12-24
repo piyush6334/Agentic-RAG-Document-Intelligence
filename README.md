@@ -1,5 +1,7 @@
 # docintel: hybrid document retrieval for AI agents
 
+[![tests](https://github.com/piyush6334/Agentic-RAG-Document-Intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/piyush6334/Agentic-RAG-Document-Intelligence/actions/workflows/ci.yml)
+
 Ask questions over your own PDFs, Word files and notes and get **page-level citations**, using
 local retrieval: BM25 + dense embeddings, fused with Reciprocal Rank Fusion, then reranked by
 a cross-encoder. It runs on a laptop CPU with no API keys or vector database, and documents
