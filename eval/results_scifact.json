@@ -1,0 +1,47 @@
+{
+  "meta": {
+    "dataset": "scifact",
+    "split": "test",
+    "docs": 5183,
+    "queries": 300,
+    "candidates": 100,
+    "embed_seconds": 670.8,
+    "machine": "arm64 Darwin (CPU only)",
+    "python": "3.9.6",
+    "date": "2026-12-24"
+  },
+  "results": [
+    {
+      "config": "BM25",
+      "ndcg@10": 0.6735,
+      "recall@10": 0.8001,
+      "recall@100": 0.8992,
+      "mrr@10": 0.6398,
+      "ms_per_query": 5.8
+    },
+    {
+      "config": "Dense (bge-small-en-v1.5)",
+      "ndcg@10": 0.7057,
+      "recall@10": 0.8296,
+      "recall@100": 0.9433,
+      "mrr@10": 0.6725,
+      "ms_per_query": 10.4
+    },
+    {
+      "config": "Hybrid: BM25 + dense, RRF",
+      "ndcg@10": 0.7144,
+      "recall@10": 0.8329,
+      "recall@100": 0.965,
+      "mrr@10": 0.6828,
+      "ms_per_query": 12.9
+    },
+    {
+      "config": "Hybrid + cross-encoder rerank",
+      "ndcg@10": 0.6711,
+      "recall@10": 0.8056,
+      "recall@100": 0.965,
+      "mrr@10": 0.6352,
+      "ms_per_query": 5465.4
+    }
+  ]
+}
