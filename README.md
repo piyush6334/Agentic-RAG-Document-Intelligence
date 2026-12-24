@@ -20,6 +20,11 @@ $ docintel search "WFH rules" -q "remote work from home policy" -k 1
     Staff may work from home two days a week with manager approval.
 ```
 
+> **Ready-made agent skill:** want this as a drop-in skill for Claude Code, Codex or Cursor
+> (one self-contained script plus a SKILL.md workflow that plans searches and cites pages)?
+> It is on Agensi: [Doc Intel: Cited Answers from Your PDFs & Docs](https://agensi.io/skills/doc-intel-cited-answers-from-your-pdfs-docs).
+> This repo, the engine underneath, stays free and MIT.
+
 ## Benchmark
 
 BEIR **SciFact** test split: 5,183 research abstracts, 300 questions, measured 2026-12-24 on
@@ -123,6 +128,9 @@ This is an independent, from-scratch implementation of the retrieval ideas I wor
 production. The architecture write-up of that production system (Docflow, built at Saatirmind
 Softech, 2025–26) is in [`docs/docflow-architecture.md`](docs/docflow-architecture.md). No
 company code, data or prompts are used here.
+
+The packaged agent skill built on these ideas is listed on
+[Agensi](https://agensi.io/skills/doc-intel-cited-answers-from-your-pdfs-docs).
 
 ## Roadmap
 
